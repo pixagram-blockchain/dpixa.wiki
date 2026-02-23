@@ -71,9 +71,7 @@ Download `dist/dpixa.js` from the repository and include it in your HTML:
 <script src="https://unpkg.com/@pixagram/dpixa@latest/dist/dpixa.js"></script>
 <script>
   const client = new dpixa.Client([
-    "https://api.pixagram.io",
-    "https://api.hivekings.com",
-    "https://anyx.io"
+    "https://pixagram.dev"
   ]);
 
   client.database
